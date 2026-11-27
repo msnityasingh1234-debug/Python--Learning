@@ -1,0 +1,11 @@
+*, but this parameter collects as many arguments as the calling line provides
+
+You can also import a specific function from a module. Here’s the general syntax for this approach: 
+from module_name import function_name
+
+You can import as many functions as you want from a module by separating each function’s name with a comma:
+from module_name import function_0, function_1, function_2
+
+You can tell Python to import every function in a module by using the asterisk (*) operator:
+
+The slice notation [:] makes a copy of the list to send to the function.
